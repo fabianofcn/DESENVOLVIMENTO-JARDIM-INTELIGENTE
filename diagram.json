@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "author": "Jardim Inteligente",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-esp32-devkit-v1", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-dht22", "id": "dht", "top": -110, "left": 190, "attrs": { "temperature": "24", "humidity": "40" } },
+    { "type": "wokwi-potentiometer", "id": "soil", "top": 200, "left": 190, "attrs": { "value": "512" } },
+    { "type": "wokwi-lcd1602", "id": "lcd", "top": -180, "left": -230, "attrs": { "pins": "i2c" } },
+    { "type": "wokwi-relay-module", "id": "relay", "top": 30, "left": 240, "attrs": { "transistor": "npn" } },
+    { "type": "wokwi-led", "id": "alarm", "top": 180, "left": -180, "attrs": { "color": "red", "label": "Alarme" } },
+    { "type": "wokwi-resistor", "id": "r1", "top": 240, "left": -130, "attrs": { "value": "220" } },
+    { "type": "wokwi-buzzer", "id": "buzzer", "top": 140, "left": -250, "attrs": {} }
+  ],
+  "connections": [
+    [ "esp:3V3", "dht:VCC", "red", [] ],
+    [ "esp:GND.1", "dht:GND", "black", [] ],
+    [ "esp:D4", "dht:SDA", "green", [] ],
+    [ "esp:3V3", "soil:VCC", "red", [] ],
+    [ "esp:GND.1", "soil:GND", "black", [] ],
+    [ "esp:D34", "soil:SIG", "green", [] ],
+    [ "esp:3V3", "lcd:VCC", "red", [] ],
+    [ "esp:GND.1", "lcd:GND", "black", [] ],
+    [ "esp:D21", "lcd:SDA", "blue", [] ],
+    [ "esp:D22", "lcd:SCL", "yellow", [] ],
+    [ "esp:3V3", "relay:VCC", "red", [] ],
+    [ "esp:GND.1", "relay:GND", "black", [] ],
+    [ "esp:D26", "relay:IN", "orange", [] ],
+    [ "esp:D27", "r1:1", "orange", [] ],
+    [ "r1:2", "alarm:A", "orange", [] ],
+    [ "alarm:C", "esp:GND.1", "black", [] ],
+    [ "esp:D25", "buzzer:2", "orange", [] ],
+    [ "buzzer:1", "esp:GND.1", "black", [] ],
+    [ "esp:TX0", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX0", "$serialMonitor:TX", "", [] ]
+  ],
+  "dependencies": {}
+}
