@@ -140,15 +140,16 @@ Documentação estendida (visão geral, instalação e execução, arquitetura d
 Se este projeto for utilizado em trabalhos acadêmicos, relatórios ou sistemas derivados, cite o repositório no GitHub:
 
 ```
-Koga, Wellington. Estação de Monitoramento de Jardim Inteligente — Trabalho
-Complementar NP1, Sistemas Digitais, Engenharia da Computação (UNIP). GitHub, 2026.
+Koga, Wellington; Nogueira, Fabiano da Cruz. Estação de Monitoramento de Jardim
+Inteligente — Trabalho Complementar NP1, Sistemas Digitais, Engenharia da
+Computação (UNIP). GitHub, 2026.
 Disponível em: https://github.com/fabianofcn/Desafio_jardim_inteligente-COMP
 ```
 
 BibTeX:
 ```bibtex
 @software{koga2026jardiminteligente,
-  author    = {Koga, Wellington},
+  author    = {Koga, Wellington and Nogueira, Fabiano da Cruz},
   title     = {Estação de Monitoramento de Jardim Inteligente},
   year      = {2026},
   publisher = {GitHub},
