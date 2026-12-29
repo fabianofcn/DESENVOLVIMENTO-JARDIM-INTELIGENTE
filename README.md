@@ -86,7 +86,7 @@ O histórico de commits deste repositório mostra a evolução do projeto por et
 ### Passo a passo
 1. Baixe o repositório (**Code → Download ZIP**) ou clone:
    ```bash
-   git clone https://github.com/tomiykoga/jardim_inteligente.git
+   git clone https://github.com/fabianofcn/Desafio_jardim_inteligente-COMP.git
    ```
 2. Coloque a pasta em um caminho **sem espaços e sem acentos**, por exemplo `C:\Projetos\jardim_inteligente`.
 3. No VS Code: **File → Open Folder** e selecione a pasta `jardim_inteligente`.
